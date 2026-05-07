@@ -33,7 +33,7 @@ export default defineConfig(
       "**/*.d.ts",
       "dist/**",
       "node_modules/**",
-      "pnpm-lock.yaml",
+      "bun.lock",
     ],
   },
 );
