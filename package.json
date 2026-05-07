@@ -36,6 +36,8 @@
   },
   "scripts": {
     "build": "tsc",
+    "docker:build": "docker build -t pipenet-server .",
+    "docker:run": "docker run --rm -p 3000:3000 -p 3001:3001 pipenet-server",
     "lint": "eslint . && knip",
     "release": "semantic-release",
     "start:server": "node dist/server/index.js",
